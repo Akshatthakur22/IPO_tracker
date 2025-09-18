@@ -1,0 +1,156 @@
+{
+  "scraped_at": "2025-09-08T15:35:52.379119",
+  "total_ipos": 3,
+  "ipos": [
+    {
+      "basic_info": {
+        "ipo_name": "Optivalue Tek Consulting",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "OPTIVALUE"
+      },
+      "dates": {
+        "open_date": "2025-09-02",
+        "close_date": "2025-09-04",
+        "listing_date": "2025-09-10",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-07",
+        "refund_date": "2025-12-07"
+      },
+      "pricing_allocation": {
+        "price_band": "₹80                                                    – ₹84",
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {
+        "qib_split": "11.68%",
+        "nii_split": "8.88%",
+        "retail_split": "20.64%"
+      },
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "past_performance": "with 500+ integration projects across 20+ countries.",
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-04T19:31:38.000440"
+      },
+      "validation_errors": [
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: investor_info.anchor_investors"
+      ]
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Goel Construction",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "GOELCONS"
+      },
+      "dates": {
+        "open_date": "2025-09-02",
+        "close_date": "2025-09-04",
+        "listing_date": "2025-09-10",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-07",
+        "refund_date": "2025-12-07"
+      },
+      "pricing_allocation": {
+        "price_band": "₹249                                                    – ₹262",
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {
+        "qib_split": "7.08%",
+        "nii_split": "5.32%",
+        "retail_split": "12.40%"
+      },
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-04T19:32:16.704689"
+      },
+      "validation_errors": [
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: investor_info.anchor_investors",
+        "Missing required field: investor_info.past_performance"
+      ]
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Austere Systems",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "AUSTERE"
+      },
+      "dates": {
+        "open_date": "2025-09-03",
+        "close_date": "2025-09-08",
+        "listing_date": "2025-09-11",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-08",
+        "refund_date": "2025-12-08"
+      },
+      "pricing_allocation": {
+        "price_band": "₹52                                                    – ₹55",
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {
+        "qib_split": "5.26%",
+        "nii_split": "4.08%",
+        "retail_split": "9.44%"
+      },
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "past_performance": "with 100+ completed projects across sectors.",
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-07T01:22:17.223782"
+      },
+      "validation_errors": [
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: investor_info.anchor_investors"
+      ]
+    }
+  ]
+}

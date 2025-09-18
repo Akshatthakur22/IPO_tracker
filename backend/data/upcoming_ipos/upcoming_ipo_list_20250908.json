@@ -1,0 +1,482 @@
+{
+  "scraped_at": "2025-09-08T15:35:52.375307",
+  "total_ipos": 28,
+  "ipos": [
+    {
+      "basic_info": {
+        "ipo_name": "Cult.fit",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "PhonePe",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Flipkart",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Groww",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Zepto",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Meesho",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Pine Labs",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "CarDekho",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Urban Company",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Lenskart Solutions",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Studds Accessories",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Shadowfax",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Zetwerk",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "PayU",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Hero Fincorp",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Milky Mist",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Innoviti",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "SBI Mutual Fund",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Tata Capital",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "BMW Ventures",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "National Stock Exchange",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "LG electronics",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Allied Engineering Works",
+        "exchange": "BSE SME",
+        "ipo_type": "SME"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Juniper Green Energy",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Emmvee Photovoltaic Power",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Safex Chemicals",
+        "exchange": "BSE SME",
+        "ipo_type": "SME"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.748084",
+        "scraped_at": "2025-09-04T19:30:14.748084"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "ICICI Prudential Asset Management Company",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.754738",
+        "scraped_at": "2025-09-04T19:30:14.754738"
+      }
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Infraprime Logistics Technologies",
+        "exchange": "NSE/BSE",
+        "ipo_type": "Mainboard"
+      },
+      "dates": {
+        "open_date": "2025-09-15",
+        "close_date": "2025-09-18",
+        "listing_date": "2025-09-25"
+      },
+      "metadata": {
+        "data_source": "Zerodha",
+        "last_updated": "2025-09-04T19:30:14.755094",
+        "scraped_at": "2025-09-04T19:30:14.755094"
+      }
+    }
+  ]
+}

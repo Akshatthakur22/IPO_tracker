@@ -1,0 +1,173 @@
+{
+  "total_ipos": 5,
+  "field_stats": {
+    "basic_info.ipo_name": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "basic_info.exchange": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "basic_info.ipo_type": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "dates.open_date": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "dates.close_date": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "dates.listing_date": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "dates.allotment_date": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "dates.refund_date": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "pricing_allocation.price_band": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "pricing_allocation.lot_size": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "pricing_allocation.issue_size": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "financial_metrics.market_cap": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "financial_metrics.pe_ratio": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "financial_metrics.roce": {
+      "present": 0,
+      "missing": 5,
+      "percentage": 0.0
+    },
+    "financial_metrics.eps": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "financial_metrics.book_value": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "allocation_splits.qib_split": {
+      "present": 3,
+      "missing": 2,
+      "percentage": 60.0
+    },
+    "allocation_splits.nii_split": {
+      "present": 3,
+      "missing": 2,
+      "percentage": 60.0
+    },
+    "allocation_splits.retail_split": {
+      "present": 3,
+      "missing": 2,
+      "percentage": 60.0
+    },
+    "company_details.objectives": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "company_details.registrar": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "company_details.promoter_holding_pre": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "company_details.promoter_holding_post": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "investor_info.anchor_investors": {
+      "present": 0,
+      "missing": 5,
+      "percentage": 0.0
+    },
+    "investor_info.peer_comparison": {
+      "present": 5,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "investor_info.past_performance": {
+      "present": 2,
+      "missing": 3,
+      "percentage": 40.0
+    }
+  },
+  "category_stats": {
+    "basic_info": {
+      "present": 15,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "dates": {
+      "present": 25,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "pricing_allocation": {
+      "present": 15,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "financial_metrics": {
+      "present": 20,
+      "missing": 5,
+      "percentage": 80.0
+    },
+    "allocation_splits": {
+      "present": 9,
+      "missing": 6,
+      "percentage": 60.0
+    },
+    "company_details": {
+      "present": 20,
+      "missing": 0,
+      "percentage": 100.0
+    },
+    "investor_info": {
+      "present": 7,
+      "missing": 8,
+      "percentage": 46.666666666666664
+    }
+  },
+  "scraped_at": "2025-09-04T01:33:50.209286"
+}

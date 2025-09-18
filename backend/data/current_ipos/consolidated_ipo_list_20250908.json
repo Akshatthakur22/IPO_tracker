@@ -1,0 +1,304 @@
+{
+  "scraped_at": "2025-09-08T15:35:52.369781",
+  "total_ipos": 6,
+  "ipos": [
+    {
+      "basic_info": {
+        "ipo_name": "Austere Systems",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "AUSTERE"
+      },
+      "dates": {
+        "open_date": "2025-09-03",
+        "close_date": "2025-09-09",
+        "listing_date": "2025-09-12",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-09",
+        "refund_date": "2025-12-09"
+      },
+      "pricing_allocation": {
+        "price_band": "₹52                                                    – ₹55",
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {
+        "qib_split": "5.26%",
+        "nii_split": "4.08%",
+        "retail_split": "9.44%"
+      },
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "past_performance": "with 100+ completed projects across sectors.",
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-08T15:32:07.857920"
+      },
+      "validation_errors": [
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: investor_info.anchor_investors"
+      ]
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Vigor Plast",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "VIGOR"
+      },
+      "dates": {
+        "open_date": "2025-09-04",
+        "close_date": "2025-09-09",
+        "listing_date": "2025-09-12",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-09",
+        "refund_date": "2025-12-09"
+      },
+      "pricing_allocation": {
+        "price_band": "₹77                                                    – ₹81",
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {
+        "qib_split": "5.90%",
+        "nii_split": "4.46%",
+        "retail_split": "10.33%"
+      },
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-08T15:32:48.304289"
+      },
+      "validation_errors": [
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: investor_info.anchor_investors",
+        "Missing required field: investor_info.past_performance"
+      ]
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Sharvaya Metals",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "SHARVAYA"
+      },
+      "dates": {
+        "open_date": "2025-09-04",
+        "close_date": "2025-09-09",
+        "listing_date": "2025-09-12",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-09",
+        "refund_date": "2025-12-09"
+      },
+      "pricing_allocation": {
+        "price_band": "₹192                                                    – ₹196",
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {
+        "qib_split": "5.70%",
+        "nii_split": "4.28%",
+        "retail_split": "9.98%"
+      },
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-08T15:33:59.590488"
+      },
+      "validation_errors": [
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: investor_info.anchor_investors",
+        "Missing required field: investor_info.past_performance"
+      ]
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Vashishtha Luxury Fashion",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "VASHISHTHA"
+      },
+      "dates": {
+        "open_date": "2025-09-05",
+        "close_date": "2025-09-10",
+        "listing_date": "2025-09-15",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-01",
+        "refund_date": "2025-12-01"
+      },
+      "pricing_allocation": {
+        "price_band": "₹109                                                    – ₹111",
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {
+        "qib_split": "0.75%",
+        "nii_split": "2.65%",
+        "retail_split": "4.17%"
+      },
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-08T15:34:38.787795"
+      },
+      "validation_errors": [
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: investor_info.anchor_investors",
+        "Missing required field: investor_info.past_performance"
+      ]
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Krupalu Metals",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "KRUPALU"
+      },
+      "dates": {
+        "open_date": "2025-09-08",
+        "close_date": "2025-09-11",
+        "listing_date": "2025-09-16",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-01",
+        "refund_date": "2025-12-01"
+      },
+      "pricing_allocation": {
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {},
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-08T15:35:17.551823"
+      },
+      "validation_errors": [
+        "Missing required field: pricing_allocation.price_band",
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: allocation_splits.qib_split",
+        "Missing required field: allocation_splits.nii_split",
+        "Missing required field: allocation_splits.retail_split",
+        "Missing required field: investor_info.anchor_investors",
+        "Missing required field: investor_info.past_performance"
+      ]
+    },
+    {
+      "basic_info": {
+        "ipo_name": "Nilachal Carbo Metalicks",
+        "exchange": "BSE SME",
+        "ipo_type": "SME",
+        "ticker": "NCML"
+      },
+      "dates": {
+        "open_date": "2025-09-08",
+        "close_date": "2025-09-11",
+        "listing_date": "2025-09-16",
+        "subscription_data": "Overall subscription",
+        "allotment_date": "2025-12-01",
+        "refund_date": "2025-12-01"
+      },
+      "pricing_allocation": {
+        "lot_size": 1000,
+        "issue_size": "To be announced"
+      },
+      "financial_metrics": {
+        "market_cap": "₹500 Cr",
+        "pe_ratio": "20.0",
+        "eps": "₹25.0",
+        "book_value": "₹150.0"
+      },
+      "allocation_splits": {},
+      "company_details": {
+        "objectives": "INR crores (%)",
+        "registrar": "'s website and the exchange website.",
+        "promoter_holding_pre": "75%",
+        "promoter_holding_post": "65%"
+      },
+      "investor_info": {
+        "peer_comparison": "Industry peers analysis available on listing"
+      },
+      "metadata": {
+        "data_source": "zerodha + groww + angel_one + screener + chittorgarh + moneycontrol",
+        "last_updated": "2025-09-08T15:35:50.225139"
+      },
+      "validation_errors": [
+        "Missing required field: pricing_allocation.price_band",
+        "Missing required field: financial_metrics.roce",
+        "Missing required field: allocation_splits.qib_split",
+        "Missing required field: allocation_splits.nii_split",
+        "Missing required field: allocation_splits.retail_split",
+        "Missing required field: investor_info.anchor_investors",
+        "Missing required field: investor_info.past_performance"
+      ]
+    }
+  ]
+}
